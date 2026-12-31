@@ -3,15 +3,14 @@
 ## Sabagh Next
 **صباغ · Windows / Android · Flutter**
 
-![Dashboard design prototype](images/sabagh-desktop-preview.png)
+![Redesigned Windows dashboard](images/sabagh-desktop-v0.9.19.png)
 
-<img src="images/sabagh-mobile-demo.png" width="310" alt="Android test screen, synthetic data">
+<img src="images/sabagh-mobile-v0.9.19.png" width="310" alt="Redesigned Android dashboard">
 
-![Invoice form prototype](images/sabagh-form-preview.png)
+*Redesigned v0.9.19 isolated test workspace, fictional figures.*
 
-*Design prototype and earlier isolated test UI; synthetic data only.*
-
-Business accounting and inventory interface with Persian RTL, responsive dashboards, structured forms and reports, and legacy backup import work. Original financial data is private. Legacy accounting reconciliation remains under validation.
+Business accounting and inventory: purchasing, sales, journal, stock, consignment, warranty, scrap, contacts, reporting and legacy import.
+[Full feature list](https://github.com/mrx0032/Sabagh-Next)
 
 ## Battery World
 [Live website](https://voltazh-energy.sablesorrel64.chatgpt.site)
