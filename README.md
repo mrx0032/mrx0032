@@ -32,15 +32,19 @@ A galaxy-inspired artist portfolio with interactive visuals, music and video pla
 **[Explore the live website ↗](https://starbar.sablesorrel64.chatgpt.site)**
 
 ### 03 / Zarin Hesab — زرین حساب
-<img src="images/zarin-icon.png" alt="Zarin Hesab application icon" width="100" align="left">
+[![Zarin Hesab illustrative design preview](images/zarin-design-preview.jpg)](https://github.com/mrx0032/ZarinHesab)
+
+*Design preview using illustrative values; not a live account.*
 
 An offline Android finance and inventory application built with Flutter. Persian RTL, searchable records, graphite/neon-lime design, and a glass-style balance card.
 
 **[Project case study ↗](https://github.com/mrx0032/ZarinHesab)**
 
-<br clear="all" />
-
 ### 04 / Sabagh Next — صباغ
+![Sabagh dashboard design prototype with synthetic data](images/sabagh-desktop-preview.png)
+
+*Early design prototype, using synthetic data.*
+
 Windows and Android business accounting and inventory interface with responsive dashboards, structured forms and reports, and legacy backup import work.
 
 **[Read project overview ↗](PROJECTS.md#sabagh-next)**
