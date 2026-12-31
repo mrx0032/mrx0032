@@ -2,10 +2,12 @@
 
 # AMIR | Software & Web Development
 
-**Mobile apps • Responsive websites • Persian RTL interfaces**
+**Software Development • Python & Machine Learning • Mobile & Web**
 
 I build practical software with an emphasis on clean design, thoughtful interaction, and reliable everyday workflows.
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-1C7C66?style=flat-square)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-151515?style=flat-square&logo=javascript)
@@ -22,14 +24,14 @@ I build practical software with an emphasis on clean design, thoughtful interact
 
 An energy product catalog with scroll-driven product motion, a responsive shop, an animated energy guide, and light/dark themes.
 
-**[Explore the live website ↗](https://voltazh-energy.sablesorrel64.chatgpt.site)**
+**[Live website ↗](https://voltazh-energy.sablesorrel64.chatgpt.site) · [Case study ↗](https://github.com/mrx0032/Battery-World)**
 
 ### 02 / STERN — Artist portfolio
 [![STERN galaxy homepage](images/stern.jpg)](https://starbar.sablesorrel64.chatgpt.site)
 
 A galaxy-inspired artist portfolio with interactive visuals, music and video players, a journal, and a separate authenticated editing interface.
 
-**[Explore the live website ↗](https://starbar.sablesorrel64.chatgpt.site)**
+**[Live website ↗](https://starbar.sablesorrel64.chatgpt.site) · [Case study ↗](https://github.com/mrx0032/STERN)**
 
 ### 03 / Zarin Hesab — زرین حساب
 [![Zarin Hesab illustrative design preview](images/zarin-design-preview.jpg)](https://github.com/mrx0032/ZarinHesab)
@@ -47,14 +49,22 @@ An offline Android finance and inventory application built with Flutter. Persian
 
 Windows and Android business accounting and inventory interface with responsive dashboards, structured forms and reports, and legacy backup import work.
 
-**[Read project overview ↗](PROJECTS.md#sabagh-next)**
+**[Case study ↗](https://github.com/mrx0032/Sabagh-Next)**
 
-## Development focus
+## Technical skills
 
-- Mobile and desktop applications
-- Responsive web interfaces and scroll-based motion
-- Persian-first and right-to-left layouts
-- Local data workflows, testing, and privacy-conscious design
+| Area | Skills |
+|---|---|
+| Python & AI | Python, machine learning, data analysis, AI integration |
+| App development | Flutter, Dart, Android, Windows, responsive UI |
+| Web development | HTML, CSS, JavaScript, responsive websites, 3D motion and interactions |
+| Backend & data | REST APIs, SQLite, SQL, local data storage, authentication and validation |
+| Design & delivery | UI/UX, Persian RTL, Git/GitHub, testing, performance optimization, technical SEO |
+
+## Additional project work
+- **Taraz Pro** — purchase, sales and inventory application prototype for Android and Windows.
+- **Crypto Sentry** — market monitoring and signal research prototype; experimental analysis, not a financial performance claim.
+
 
 ## Contact & collaborations
 
