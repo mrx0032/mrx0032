@@ -43,11 +43,11 @@ An offline Android finance and inventory application built with Flutter. Persian
 **[Project case study ↗](https://github.com/mrx0032/ZarinHesab)**
 
 ### 04 / Sabagh Next — صباغ
-![Sabagh dashboard design prototype with synthetic data](images/sabagh-desktop-preview.png)
+![Sabagh redesigned Windows dashboard, synthetic data](images/sabagh-desktop-v0.9.19.png)
 
-*Early design prototype, using synthetic data.*
+*Redesigned Windows screenshot (v0.9.19) using synthetic data.*
 
-Windows and Android business accounting and inventory interface with responsive dashboards, structured forms and reports, and legacy backup import work.
+Windows and Android business accounting and inventory application: purchasing, sales, permanent journal, inventory, consignment, warranty, scrap, contacts, reports and legacy backup workflows.
 
 **[Case study ↗](https://github.com/mrx0032/Sabagh-Next)**
 
